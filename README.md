@@ -36,7 +36,6 @@ The dataset contains historical EV charging station observations from the United
 - Matplotlib
 - Seaborn
 - Google Colab
-- Streamlit
 
 ##  Machine Learning Model
 
@@ -56,11 +55,7 @@ The notebook uses a chronological 80/20 train-test split when a valid timestamp 
 ## Project Structure
 
 ```text
-EV-ChargeSmart/
-│
 ├── EV_ChargeSmart_Beginner.ipynb
-├── app.py
-├── requirements.txt
 ├── README.md
 │
 └── chargesmart_model/
