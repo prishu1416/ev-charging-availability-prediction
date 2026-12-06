@@ -1,0 +1,15 @@
+{
+  "feature_cols": [
+    "hour",
+    "day_of_week",
+    "month",
+    "station_id"
+  ],
+  "station_col": "station_id",
+  "dataset_file": "/content/drive/MyDrive/ev/ev_charging_station_data.csv",
+  "target_definition": "busy=1 when available/total <= 0.20, or mapped from status labels",
+  "classes": {
+    "0": "Not busy",
+    "1": "Busy"
+  }
+}
